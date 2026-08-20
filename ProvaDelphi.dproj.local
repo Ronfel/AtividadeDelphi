@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2022/04/02 15:17:31.537,=P:\Delphi\Unit1.pas</Transaction>
+    <Transaction>2022/04/02 19:45:03.919,P:\Delphi\ProvaDelphi\View\FormPrincipal.pas=P:\Delphi\Unit1.pas</Transaction>
+    <Transaction>2022/04/02 19:45:03.919,P:\Delphi\ProvaDelphi\View\FormPrincipal.dfm=P:\Delphi\Unit1.dfm</Transaction>
+    <Transaction>2022/04/02 20:01:56.273,P:\Delphi\ProvaDelphi\Project1.dproj=P:\Delphi\Project1.dproj</Transaction>
+    <Transaction>2022/04/02 20:02:18.444,P:\Delphi\ProvaDelphi\ProvaDelphi.dproj=P:\Delphi\ProvaDelphi\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>

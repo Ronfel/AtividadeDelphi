@@ -1,0 +1,30 @@
+unit ProvaDelphi.Model.LogDownload;
+
+interface
+
+type
+  TLogDownload = class
+     FCodigo    : Integer;
+     FURL       : AnsiString;
+     FDataInicio: TDateTime;
+     FDataFim   : TDateTime;
+
+     procedure setCodigo(const value: Integer);
+     function getCodigo: Integer;
+     procedure setURL(const value: AnsiString);
+     function getURL: AnsiString;
+     procedure setDataInicio(const value: TDateTime);
+     function getDataInicio: TDateTime;
+     procedure setDataFim(const value: TDateTime);
+     function getDataFim: TDateTime;
+  protected
+  public
+     property Codigo    : Integer    read getCodigo     write setCodigo;
+     property URL       : AnsiString read getURL        write setURL;
+     property DataInicio: TDateTime  read getDataInicio write setDataInicio;
+     property DataFim   : TDateTime  read getDataFim    write setDataFim;
+  end;
+
+implementation
+
+end.

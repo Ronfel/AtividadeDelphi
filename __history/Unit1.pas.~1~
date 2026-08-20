@@ -1,0 +1,15 @@
+﻿unit Unit1;
+
+interface
+
+type
+    TDownload: class
+      FURL       : AnsiString;
+     procedure setURL(const value: AnsiString);
+     function getURL: AnsiString;
+    end;
+end;
+
+implementation
+
+end.

@@ -1,0 +1,15 @@
+unit ProvaDelphi.Model.LogDownload;
+
+interface
+
+type
+  TLogDownload = class
+     FCodigo: Integer;
+     FURL: AnsiString;
+     FDataInicio: TDateTime;
+     FDataFim: TDateTime;
+  end;
+
+implementation
+
+end.
